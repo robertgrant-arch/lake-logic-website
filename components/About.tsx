@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import OurStoryVideo from './OurStoryVideo';
 
 export default function About() {
   return (
@@ -7,17 +8,10 @@ export default function About() {
         <div className="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
           {/* Image column */}
           <div className="relative reveal-left">
-            {/* Main image */}
+            {/* Main video */}
             <div className="relative rounded-2xl overflow-hidden shadow-2xl aspect-[4/3]">
-              <Image
-                                          src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=1200&q=80"
-                                          alt="Serene lake with dock and green tree-lined shoreline"
-                            unoptimized
-                fill
-                className="object-cover"
-                sizes="(max-width: 1024px) 100vw, 50vw"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-navy-900/20 to-transparent" />
+              <OurStoryVideo />
+              <div className="absolute inset-0 bg-gradient-to-t from-navy-900/20 to-transparent pointer-events-none" />
             </div>
 
             {/* Floating accent card */}
